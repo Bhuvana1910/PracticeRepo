@@ -1,2 +1,2 @@
 # PracticeRepo
-This is for practice the Git 
+This is for practicing the Git 
